@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Actividad2</string>
+
+    // CONTENEDORES SPLASH //
+    <string name="Nombre_app_Splash">Vortex</string>
+    <string name="Nombre_autor_Splash">Daniel Rodriguez</string>
+
+    // CONTENEDOR HOME //
+    <string name="Nombre_app_Home">Vortex</string>
+    <string name="Bienvenida_home">Bienvenido a Vortex, tu centro de mando digital. Hemos configurado un entorno blindado para que gestiones tus accesos y activos con total tranquilidad.</string>
+    <string name="TextoBoton_home">Comienza</string>
+    <string name="registrate_home">Registrate</string>
+
+    // CONTENEDOR LOGIN //
+    <string name="Nombre_app_Login">Vortex</string>
+    <string name="Descripcion_Login">La aventura está por iniciar, por favor inicia sesión.</string>
+    <string name="Ingresar_login">Ingresar</string>
+    <string name="Recupera_Login">Recupera tu contraseña</string>
+    <string name="Mensaje_Lgin">No tienes Cuenta?</string>
+    <string name="Registrate_Login">Registrate</string>
+
+    // CONTENEDOR REGISTRO //
+    <string name="Button_Registrarse">Registrate</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    // HEADER //
+    <string name="VORTEX_Header">VORTEX</string>
+
+</resources>

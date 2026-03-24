@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nav_perfil" type="id" />
+    <item name="nav_configuracion" type="id" />
+    <item name="nav_ayuda" type="id" />
+    <item name="nav_salir" type="id" />
+</resources>

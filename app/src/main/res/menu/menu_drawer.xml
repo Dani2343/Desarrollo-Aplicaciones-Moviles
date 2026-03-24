@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_perfil"
+        android:icon="@drawable/ic_perfil"
+        android:title="Mi Perfil" />
+    <item
+        android:id="@+id/nav_ajustes"
+        android:icon="@drawable/ic_ajustes"
+        android:title="Configuración" />
+    <item
+        android:id="@+id/nav_soporte"
+        android:icon="@drawable/ic_soporte"
+        android:title="Soporte" />
+    <item
+        android:id="@+id/nav_salir"
+        android:icon="@drawable/ic_salir"
+        android:title="Cerrar Sesión" />
+</menu>

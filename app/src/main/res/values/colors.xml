@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_primary">#E6E6E6</color>
+    <color name="Letra_Boton">#FFFFFF</color>
+    <color name="Color_app">#DD0D9F</color>
+    <color name="Letra_NomApp">#223962</color>
+    <color name="Color_Negro">#000000</color>
+    <color name="Color_Fondo_App">#27B0DC</color>
+    <color name="Color_Fondo_Home">#27B0DC</color>
+    <color name="Color_Gris_Campo_Formulario">#9E9E9E</color>
+
+
+</resources>
