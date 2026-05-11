@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:backgroundTint="@color/Color_Fondo_Home"
+    tools:context=".Activities.UI.Inicio.Home">
+
+    <TextView
+        android:id="@+id/EditarPerfil_Titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/arbutus"
+        android:text="@string/editar_perfil"
+        android:gravity="center"
+        android:textColor="@color/Letra_NomApp"
+        android:textSize="35sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingBottom="30dp">
+
+            <!-- FrameLayout contenedor -->
+            <FrameLayout
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="24dp">
+
+                <!-- Foto de perfil circular -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_gravity="center"
+                    app:cardCornerRadius="60dp"
+                    app:cardElevation="6dp">
+
+                    <ImageView
+                        android:id="@+id/iv_editar_foto"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:src="@mipmap/ic_launcher_round"
+                        android:contentDescription="Foto de perfil" />
+                </androidx.cardview.widget.CardView>
+
+                <!-- Ícono de cámara: Arreglado con CardView pequeño para círculo blanco perfecto -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:layout_gravity="bottom|end"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginBottom="8dp"
+
+                    app:cardCornerRadius="22.5dp"
+                    app:cardElevation="8dp">
+
+                    <ImageView
+                        android:id="@+id/iv_camara_icon"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/ic_launcher_cameraeditar_foreground"
+                        app:tint="@color/Color_Negro"
+                        android:contentDescription="@string/cambiar_foto" />
+                </androidx.cardview.widget.CardView>
+
+            </FrameLayout>
+
+            <EditText
+                android:id="@+id/et_editar_nombres"
+                android:layout_width="330dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/campo_formulario_sinfondo"
+                android:ems="10"
+                android:hint="Nombres"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
+                android:textColorHint="@color/Color_Gris_Campo_Formulario"
+                android:inputType="textPersonName"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textColor="@color/Color_Negro"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/et_editar_apellidos"
+                android:layout_width="330dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/campo_formulario_sinfondo"
+                android:ems="10"
+                android:hint="Apellidos"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
+                android:textColorHint="@color/Color_Gris_Campo_Formulario"
+                android:inputType="textPersonName"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textColor="@color/Color_Negro"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/et_editar_correo"
+                android:layout_width="330dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/campo_formulario_sinfondo"
+                android:ems="10"
+                android:hint="Correo Electronico"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
+                android:textColorHint="@color/Color_Gris_Campo_Formulario"
+                android:inputType="textEmailAddress"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textColor="@color/Color_Negro"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/et_editar_contrasena"
+                android:layout_width="330dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/campo_formulario_sinfondo"
+                android:ems="10"
+                android:hint="Contraseña"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
+                android:textColorHint="@color/Color_Gris_Campo_Formulario"
+                android:inputType="textPassword"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textColor="@color/Color_Negro"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/et_editar_recontrasena"
+                android:layout_width="330dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/campo_formulario_sinfondo"
+                android:ems="10"
+                android:hint="Repite Tu Contraseña"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
+                android:textColorHint="@color/Color_Gris_Campo_Formulario"
+                android:inputType="textPassword"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textColor="@color/Color_Negro"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_guardar_perfil"
+                android:layout_width="280dp"
+                android:layout_height="68dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/Letra_NomApp"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
+                android:text="Guardar Cambios"
+                android:textColor="@color/Letra_Boton"
+                android:textSize="25sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

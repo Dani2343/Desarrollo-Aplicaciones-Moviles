@@ -25,10 +25,12 @@
                 android:layout_height="match_parent"
                 android:gravity="center"
                 android:orientation="horizontal"
-                android:layout_marginEnd="56dp"> <ImageView
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:src="@drawable/logoaplicativo" />
+                android:layout_marginEnd="56dp">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/logoaplicativo" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -67,6 +69,9 @@
         android:layout_height="match_parent"
         android:layout_gravity="start"
         android:background="@color/Color_Fondo_App"
+        android:fitsSystemWindows="true"
+        app:itemIconTint="@color/Letra_Boton"
+        app:itemTextColor="@color/Letra_Boton"
         app:headerLayout="@layout/nav_header"
         app:menu="@menu/menu_drawer" />
 

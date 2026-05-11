@@ -67,21 +67,23 @@
             android:orientation="vertical">
 
             <EditText
-                android:id="@+id/inputUser"
+                android:id="@+id/et_login_correo"
                 android:layout_width="280dp"
                 android:layout_height="65dp"
                 android:background="@drawable/campo_formulario_sinfondo"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
                 android:hint="Usuario"
                 android:inputType="textPersonName"
                 android:paddingStart="20dp"
                 android:textSize="18sp" />
 
             <EditText
-                android:id="@+id/inputPassword"
+                android:id="@+id/et_login_clave"
                 android:layout_width="280dp"
                 android:layout_height="65dp"
                 android:layout_marginTop="20dp"
                 android:background="@drawable/campo_formulario_sinfondo"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
                 android:hint="Contraseña"
                 android:inputType="textPassword"
                 android:paddingStart="20dp"

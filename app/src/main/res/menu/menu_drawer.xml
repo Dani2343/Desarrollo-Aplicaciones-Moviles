@@ -1,19 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-    <item
-        android:id="@+id/nav_perfil"
-        android:icon="@drawable/ic_perfil"
-        android:title="Mi Perfil" />
-    <item
-        android:id="@+id/nav_ajustes"
-        android:icon="@drawable/ic_ajustes"
-        android:title="Configuración" />
-    <item
-        android:id="@+id/nav_soporte"
-        android:icon="@drawable/ic_soporte"
-        android:title="Soporte" />
-    <item
-        android:id="@+id/nav_salir"
-        android:icon="@drawable/ic_salir"
-        android:title="Cerrar Sesión" />
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:title="" android:id="@+id/spacer" />
+
+    <item android:title="Menú Principal">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_perfil"
+                    android:icon="@drawable/ic_perfil"
+                    android:title="Mi Perfil" />
+
+                <item
+                    android:id="@+id/nav_ajustes"
+                    android:icon="@drawable/ic_ajustes"
+                    android:title="Configuración" />
+
+                <item
+                    android:id="@+id/nav_admin_panel"
+                    android:icon="@drawable/ic_menu_hamburguesa"
+                    android:title="Panel Administrativo"
+                    android:visible="false" />
+
+                <item
+                    android:id="@+id/nav_soporte"
+                    android:icon="@drawable/ic_soporte"
+                    android:title="Soporte" />
+            </group>
+        </menu>
+    </item>
+
+    <item android:title="Opciones">
+        <menu>
+            <item
+                android:id="@+id/nav_salir"
+                android:icon="@drawable/ic_salir"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
 </menu>

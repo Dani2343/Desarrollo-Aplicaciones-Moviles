@@ -11,22 +11,24 @@
     android:backgroundTint="@color/Color_Fondo_Home"
     tools:context=".Activities.UI.Inicio.Home">
 
-            <ImageView
-            android:id="@+id/logo_login"
-            android:layout_width="120dp"
-            android:layout_height="120dp"
-            app:srcCompat="@mipmap/ic_launcher_foreground" />
+    <ImageView
+        android:id="@+id/logo_login"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="20dp"
+        app:srcCompat="@mipmap/ic_launcher_foreground" />
 
-            <TextView
-                android:id="@+id/Nombre_home"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:fontFamily="@font/arbutus"
-                android:text="@string/Registrate_Login"
-                android:textColor="@color/Letra_NomApp"
-                android:textSize="45sp"
-                app:layout_constraintTop_toBottomOf="@+id/logo_home"
-                tools:text="REGISTRO" />
+    <TextView
+        android:id="@+id/Titutlo_Registro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:fontFamily="@font/arbutus"
+        android:text="@string/Registrate_Login"
+        android:textColor="@color/Letra_NomApp"
+        android:textSize="45sp"
+        app:layout_constraintTop_toBottomOf="@+id/logo_home"
+        tools:text="REGISTRO" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -38,10 +40,9 @@
             android:orientation="vertical"
             android:gravity="center">
 
-
             <EditText
                 android:id="@+id/Nombres_Registro"
-                android:layout_width="370dp"
+                android:layout_width="330dp"
                 android:layout_height="55dp"
                 android:layout_marginTop="30dp"
                 android:background="@drawable/campo_formulario_sinfondo"
@@ -49,7 +50,7 @@
                 android:hint="Nombres"
                 android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
                 android:textColorHint="@color/Color_Gris_Campo_Formulario"
-                android:inputType="textEmailAddress"
+                android:inputType="textPersonName"
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:textColor="@color/Color_Negro"
@@ -57,15 +58,15 @@
 
             <EditText
                 android:id="@+id/Apellidos_Registro"
-                android:layout_width="370dp"
+                android:layout_width="330dp"
                 android:layout_height="55dp"
-                android:layout_marginTop="30dp"
+                android:layout_marginTop="25dp"
                 android:background="@drawable/campo_formulario_sinfondo"
                 android:ems="10"
                 android:hint="Apellidos"
                 android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
                 android:textColorHint="@color/Color_Gris_Campo_Formulario"
-                android:inputType="textEmailAddress"
+                android:inputType="textPersonName"
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:textColor="@color/Color_Negro"
@@ -73,9 +74,9 @@
 
             <EditText
                 android:id="@+id/Correo_Registro"
-                android:layout_width="370dp"
+                android:layout_width="330dp"
                 android:layout_height="55dp"
-                android:layout_marginTop="30dp"
+                android:layout_marginTop="25dp"
                 android:background="@drawable/campo_formulario_sinfondo"
                 android:ems="10"
                 android:hint="Correo Electronico"
@@ -89,15 +90,15 @@
 
             <EditText
                 android:id="@+id/Contraseña_Registro"
-                android:layout_width="370dp"
+                android:layout_width="330dp"
                 android:layout_height="55dp"
-                android:layout_marginTop="30dp"
+                android:layout_marginTop="25dp"
                 android:background="@drawable/campo_formulario_sinfondo"
                 android:ems="10"
                 android:hint="Contraseña"
                 android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
                 android:textColorHint="@color/Color_Gris_Campo_Formulario"
-                android:inputType="textEmailAddress"
+                android:inputType="textPassword"
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:textColor="@color/Color_Negro"
@@ -105,30 +106,39 @@
 
             <EditText
                 android:id="@+id/RepetirContraseña_Registro"
-                android:layout_width="370dp"
+                android:layout_width="330dp"
                 android:layout_height="55dp"
-                android:layout_marginTop="30dp"
+                android:layout_marginTop="25dp"
                 android:background="@drawable/campo_formulario_sinfondo"
                 android:ems="10"
                 android:hint="Repite Tu Contraseña"
                 android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
                 android:textColorHint="@color/Color_Gris_Campo_Formulario"
-                android:inputType="textEmailAddress"
+                android:inputType="textPassword"
                 android:paddingStart="20dp"
                 android:paddingEnd="20dp"
                 android:textColor="@color/Color_Negro"
                 android:textSize="20sp" />
 
+            <CheckBox
+                android:id="@+id/CheckTerminos_Registro"
+                android:layout_width="290dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
+                android:text="Acepto los términos y condiciones"
+                android:textColor="@color/Color_Negro"
+                android:buttonTint="@color/Letra_NomApp"
+                android:textSize="16sp" />
+
             <Button
                 android:id="@+id/Button_Registrarse"
                 android:layout_width="246dp"
                 android:layout_height="68dp"
-                android:layout_marginTop="30dp"
+                android:layout_marginTop="20dp"
                 android:backgroundTint="@color/Letra_NomApp"
                 android:fontFamily="@font/tiro_devanagari_sanskrit_italic"
-
                 android:text="@string/Registrate_Login"
-
                 android:textColor="@color/Letra_Boton"
                 android:textSize="25sp"
                 app:layout_constraintTop_toBottomOf="@+id/Bienvenida_home" />

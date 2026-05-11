@@ -25,5 +25,7 @@
 
     // HEADER //
     <string name="VORTEX_Header">VORTEX</string>
+    <string name="editar_perfil">EDITAR PERFIL</string>
+    <string name="cambiar_foto" />
 
 </resources>

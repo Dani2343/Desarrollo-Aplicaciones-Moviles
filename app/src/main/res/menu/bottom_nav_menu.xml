@@ -12,6 +12,12 @@
         android:title="Explorar" />
 
     <item
+        android:id="@+id/bot_admin_gestion"
+        android:icon="@drawable/ic_menu_hamburguesa"
+        android:title="Gestión"
+        android:visible="false" />
+
+    <item
         android:id="@+id/bot_notificaciones"
         android:icon="@drawable/ic_campana"
         android:title="Avisos" />
